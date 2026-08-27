@@ -1,0 +1,12 @@
+# Versions present in the environment used to produce the results in this
+# repository. Reported results were verified against these versions; newer
+# releases will most likely work but are not what the paper was run on.
+
+pandas==3.0.1
+numpy==2.4.3
+statsmodels==0.14.6
+scipy==1.17.1
+scikit-learn==1.9.0
+matplotlib==3.10.9
+seaborn==0.13.2
+tqdm==4.67.3

@@ -1,0 +1,2293 @@
+response_id,condition,condition_label,medical_aid,EthnicOutgroup,Betrayal,Combatant,team
+P2301,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2300,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P2299,4,Local ISIS Fighter,2.0,1,1,1,5
+P2298,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P2297,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P2296,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2265,4,Local ISIS Fighter,1.0,1,1,1,2
+P2295,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P2294,4,Local ISIS Fighter,3.0,1,1,1,2
+P2291,4,Local ISIS Fighter,2.0,1,1,1,5
+P2293,5,Foreign ISIS Fighter,1.0,1,0,1,5
+P2292,1,Peshmerga,4.0,0,0,0,1
+P2264,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P2290,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P2263,1,Peshmerga,4.0,0,0,0,5
+P2262,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2289,4,Local ISIS Fighter,1.0,1,1,1,5
+P2261,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2260,4,Local ISIS Fighter,4.0,1,1,1,1
+P2259,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P2258,4,Local ISIS Fighter,4.0,1,1,1,2
+P2257,2,Displaced Sunni Arab,2.0,1,0,0,5
+P2288,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P2287,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P2286,4,Local ISIS Fighter,1.0,1,1,1,1
+P2285,2,Displaced Sunni Arab,4.0,1,0,0,5
+P2256,2,Displaced Sunni Arab,1.0,1,0,0,5
+P2255,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P2284,4,Local ISIS Fighter,3.0,1,1,1,1
+P2254,4,Local ISIS Fighter,2.0,1,1,1,3
+P2253,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P2252,2,Displaced Sunni Arab,2.0,1,0,0,5
+P2283,4,Local ISIS Fighter,1.0,1,1,1,2
+P2282,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P2281,1,Peshmerga,4.0,0,0,0,1
+P2251,2,Displaced Sunni Arab,4.0,1,0,0,3
+P2280,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P2250,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P2279,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P2249,5,Foreign ISIS Fighter,2.0,1,0,1,2
+P2278,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2277,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P2276,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P2247,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P2248,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P2275,1,Peshmerga,4.0,0,0,0,3
+P2246,4,Local ISIS Fighter,1.0,1,1,1,3
+P2274,1,Peshmerga,4.0,0,0,0,4
+P2243,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P2245,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P2244,5,Foreign ISIS Fighter,1.0,1,0,1,5
+P2273,4,Local ISIS Fighter,2.0,1,1,1,1
+P2242,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2241,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2272,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P2271,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P2240,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P2270,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2239,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2238,1,Peshmerga,4.0,0,0,0,3
+P2269,5,Foreign ISIS Fighter,1.0,1,0,1,5
+P2237,5,Foreign ISIS Fighter,2.0,1,0,1,2
+P2267,4,Local ISIS Fighter,4.0,1,1,1,1
+P2268,4,Local ISIS Fighter,3.0,1,1,1,3
+P2266,1,Peshmerga,4.0,0,0,0,2
+P2236,4,Local ISIS Fighter,1.0,1,1,1,1
+P2235,5,Foreign ISIS Fighter,1.0,1,0,1,4
+P2234,4,Local ISIS Fighter,1.0,1,1,1,3
+P2232,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P2231,1,Peshmerga,4.0,0,0,0,1
+P2233,4,Local ISIS Fighter,1.0,1,1,1,3
+P2230,1,Peshmerga,4.0,0,0,0,3
+P2229,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P2228,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2227,1,Peshmerga,4.0,0,0,0,1
+P2225,5,Foreign ISIS Fighter,3.0,1,0,1,4
+P2226,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2224,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P2223,2,Displaced Sunni Arab,3.0,1,0,0,5
+P2222,4,Local ISIS Fighter,1.0,1,1,1,5
+P2221,4,Local ISIS Fighter,2.0,1,1,1,3
+P2220,1,Peshmerga,4.0,0,0,0,1
+P2190,4,Local ISIS Fighter,3.0,1,1,1,1
+P2188,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P2187,4,Local ISIS Fighter,2.0,1,1,1,2
+P2189,2,Displaced Sunni Arab,4.0,1,0,0,2
+P2186,1,Peshmerga,4.0,0,0,0,1
+P2219,4,Local ISIS Fighter,1.0,1,1,1,3
+P2185,2,Displaced Sunni Arab,3.0,1,0,0,3
+P2184,1,Peshmerga,4.0,0,0,0,2
+P2218,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P2216,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P2217,4,Local ISIS Fighter,3.0,1,1,1,3
+P2183,1,Peshmerga,4.0,0,0,0,1
+P2214,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2182,1,Peshmerga,4.0,0,0,0,2
+P2215,5,Foreign ISIS Fighter,1.0,1,0,1,4
+P2181,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2180,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P2179,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P2212,2,Displaced Sunni Arab,4.0,1,0,0,2
+P2178,4,Local ISIS Fighter,1.0,1,1,1,1
+P2213,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P2210,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2211,4,Local ISIS Fighter,4.0,1,1,1,2
+P2177,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P2209,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P2176,4,Local ISIS Fighter,2.0,1,1,1,3
+P2208,1,Peshmerga,4.0,0,0,0,2
+P2175,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2207,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P2174,1,Peshmerga,4.0,0,0,0,1
+P2206,4,Local ISIS Fighter,2.0,1,1,1,2
+P2173,1,Peshmerga,4.0,0,0,0,5
+P2205,1,Peshmerga,4.0,0,0,0,4
+P2172,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2171,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2170,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P2169,4,Local ISIS Fighter,1.0,1,1,1,3
+P2168,1,Peshmerga,4.0,0,0,0,2
+P2204,1,Peshmerga,4.0,0,0,0,3
+P2166,4,Local ISIS Fighter,2.0,1,1,1,1
+P2167,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P2203,1,Peshmerga,4.0,0,0,0,1
+P2165,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P2164,4,Local ISIS Fighter,3.0,1,1,1,5
+P2163,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P2162,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P2202,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P2201,4,Local ISIS Fighter,4.0,1,1,1,2
+P2161,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P2160,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2200,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P2199,1,Peshmerga,4.0,0,0,0,2
+P2196,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2198,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P2197,4,Local ISIS Fighter,4.0,1,1,1,3
+P2195,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P2194,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P2158,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P2159,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2156,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2157,1,Peshmerga,4.0,0,0,0,1
+P2193,2,Displaced Sunni Arab,2.0,1,0,0,1
+P2192,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P2191,1,Peshmerga,4.0,0,0,0,4
+P2155,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P2154,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P2153,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P2152,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2151,1,Peshmerga,4.0,0,0,0,1
+P2150,1,Peshmerga,4.0,0,0,0,1
+P2149,1,Peshmerga,4.0,0,0,0,3
+P2148,2,Displaced Sunni Arab,3.0,1,0,0,2
+P2147,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2146,1,Peshmerga,4.0,0,0,0,3
+P2145,1,Peshmerga,4.0,0,0,0,2
+P2144,3,Sunni Arab Collaborator,3.0,1,1,0,4
+P2143,1,Peshmerga,4.0,0,0,0,5
+P2142,4,Local ISIS Fighter,4.0,1,1,1,2
+P2111,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P2110,4,Local ISIS Fighter,4.0,1,1,1,2
+P2141,4,Local ISIS Fighter,4.0,1,1,1,2
+P2109,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2140,1,Peshmerga,4.0,0,0,0,1
+P2139,1,Peshmerga,4.0,0,0,0,5
+P2138,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P2137,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P2107,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2106,1,Peshmerga,4.0,0,0,0,1
+P2108,2,Displaced Sunni Arab,3.0,1,0,0,1
+P2136,1,Peshmerga,4.0,0,0,0,1
+P2105,1,Peshmerga,4.0,0,0,0,3
+P2101,2,Displaced Sunni Arab,4.0,1,0,0,2
+P2104,1,Peshmerga,4.0,0,0,0,5
+P2103,4,Local ISIS Fighter,1.0,1,1,1,3
+P2102,1,Peshmerga,4.0,0,0,0,2
+P2100,4,Local ISIS Fighter,4.0,1,1,1,1
+P2135,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2099,4,Local ISIS Fighter,4.0,1,1,1,2
+P2134,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P2133,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P2098,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P2132,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2131,4,Local ISIS Fighter,3.0,1,1,1,5
+P2130,1,Peshmerga,4.0,0,0,0,1
+P2096,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2097,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2129,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P2095,1,Peshmerga,4.0,0,0,0,3
+P2128,2,Displaced Sunni Arab,4.0,1,0,0,5
+P2094,1,Peshmerga,4.0,0,0,0,5
+P2127,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P2126,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P2093,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2125,1,Peshmerga,4.0,0,0,0,1
+P2124,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P2090,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P2092,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P2091,4,Local ISIS Fighter,2.0,1,1,1,3
+P2089,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P2088,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P2087,4,Local ISIS Fighter,1.0,1,1,1,5
+P2086,5,Foreign ISIS Fighter,2.0,1,0,1,4
+P2123,1,Peshmerga,4.0,0,0,0,2
+P2085,1,Peshmerga,4.0,0,0,0,5
+P2084,1,Peshmerga,4.0,0,0,0,2
+P2122,1,Peshmerga,4.0,0,0,0,4
+P2121,4,Local ISIS Fighter,2.0,1,1,1,2
+P2083,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2081,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P2082,4,Local ISIS Fighter,4.0,1,1,1,2
+P2080,4,Local ISIS Fighter,3.0,1,1,1,1
+P2079,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P2119,4,Local ISIS Fighter,3.0,1,1,1,1
+P2120,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2078,4,Local ISIS Fighter,4.0,1,1,1,3
+P2118,1,Peshmerga,4.0,0,0,0,3
+P2117,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P2116,4,Local ISIS Fighter,1.0,1,1,1,4
+P2115,1,Peshmerga,4.0,0,0,0,2
+P2077,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P2076,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P2075,2,Displaced Sunni Arab,4.0,1,0,0,3
+P2074,1,Peshmerga,4.0,0,0,0,1
+P2114,2,Displaced Sunni Arab,4.0,1,0,0,3
+P2113,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P2073,1,Peshmerga,4.0,0,0,0,2
+P2072,1,Peshmerga,4.0,0,0,0,1
+P2112,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2071,1,Peshmerga,4.0,0,0,0,1
+P2070,4,Local ISIS Fighter,4.0,1,1,1,3
+P2069,1,Peshmerga,4.0,0,0,0,3
+P2068,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2067,1,Peshmerga,4.0,0,0,0,3
+P2066,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P2065,2,Displaced Sunni Arab,4.0,1,0,0,3
+P2064,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P2063,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P2061,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P2060,4,Local ISIS Fighter,4.0,1,1,1,3
+P2062,1,Peshmerga,4.0,0,0,0,1
+P2018,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P2059,4,Local ISIS Fighter,1.0,1,1,1,1
+P2058,1,Peshmerga,4.0,0,0,0,3
+P2057,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P2056,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P2017,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P2016,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2055,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P2054,1,Peshmerga,4.0,0,0,0,2
+P2015,4,Local ISIS Fighter,2.0,1,1,1,3
+P2014,1,Peshmerga,1.0,0,0,0,4
+P2013,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P2012,1,Peshmerga,4.0,0,0,0,2
+P2053,1,Peshmerga,4.0,0,0,0,1
+P2011,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P2010,5,Foreign ISIS Fighter,1.0,1,0,1,4
+P2051,1,Peshmerga,4.0,0,0,0,1
+P2008,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P2052,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P2009,1,Peshmerga,4.0,0,0,0,5
+P2050,4,Local ISIS Fighter,1.0,1,1,1,3
+P2049,1,Peshmerga,4.0,0,0,0,3
+P2048,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2007,1,Peshmerga,4.0,0,0,0,1
+P2047,4,Local ISIS Fighter,3.0,1,1,1,2
+P2005,4,Local ISIS Fighter,4.0,1,1,1,1
+P2006,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P2046,1,Peshmerga,4.0,0,0,0,1
+P2004,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P2003,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P2002,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P2001,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P2045,4,Local ISIS Fighter,1.0,1,1,1,5
+P2044,2,Displaced Sunni Arab,4.0,1,0,0,3
+P2000,2,Displaced Sunni Arab,4.0,1,0,0,5
+P2040,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1999,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P2043,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P2042,1,Peshmerga,4.0,0,0,0,4
+P2041,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P2038,4,Local ISIS Fighter,2.0,1,1,1,5
+P2039,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1998,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1997,1,Peshmerga,4.0,0,0,0,2
+P1996,3,Sunni Arab Collaborator,3.0,1,1,0,4
+P2037,4,Local ISIS Fighter,1.0,1,1,1,2
+P1995,4,Local ISIS Fighter,4.0,1,1,1,4
+P1993,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P2036,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1994,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P2035,4,Local ISIS Fighter,1.0,1,1,1,2
+P1992,1,Peshmerga,4.0,0,0,0,1
+P1991,1,Peshmerga,4.0,0,0,0,3
+P1990,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1989,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P1988,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1987,1,Peshmerga,4.0,0,0,0,5
+P2034,4,Local ISIS Fighter,4.0,1,1,1,2
+P2033,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P2032,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1986,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P1985,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P2030,1,Peshmerga,4.0,0,0,0,5
+P1984,1,Peshmerga,4.0,0,0,0,3
+P1983,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P2031,2,Displaced Sunni Arab,4.0,1,0,0,1
+P2029,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P2028,2,Displaced Sunni Arab,3.0,1,0,0,1
+P1982,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1981,4,Local ISIS Fighter,4.0,1,1,1,2
+P2027,4,Local ISIS Fighter,4.0,1,1,1,1
+P2026,4,Local ISIS Fighter,2.0,1,1,1,3
+P2025,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1979,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P1980,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P1978,4,Local ISIS Fighter,3.0,1,1,1,1
+P2024,1,Peshmerga,4.0,0,0,0,3
+P2023,1,Peshmerga,4.0,0,0,0,3
+P2022,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1977,4,Local ISIS Fighter,1.0,1,1,1,3
+P1976,1,Peshmerga,4.0,0,0,0,2
+P2021,1,Peshmerga,4.0,0,0,0,2
+P2020,1,Peshmerga,4.0,0,0,0,3
+P1975,1,Peshmerga,4.0,0,0,0,2
+P1971,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1974,1,Peshmerga,4.0,0,0,0,1
+P1973,4,Local ISIS Fighter,3.0,1,1,1,5
+P1972,2,Displaced Sunni Arab,3.0,1,0,0,3
+P1970,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1969,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1968,4,Local ISIS Fighter,1.0,1,1,1,2
+P1967,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1966,2,Displaced Sunni Arab,3.0,1,0,0,5
+P1965,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1964,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1963,2,Displaced Sunni Arab,3.0,1,0,0,3
+P1962,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1961,4,Local ISIS Fighter,2.0,1,1,1,3
+P1960,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1959,1,Peshmerga,4.0,0,0,0,1
+P1958,4,Local ISIS Fighter,3.0,1,1,1,5
+P1957,4,Local ISIS Fighter,1.0,1,1,1,1
+P1956,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1954,4,Local ISIS Fighter,1.0,1,1,1,1
+P1953,2,Displaced Sunni Arab,3.0,1,0,0,3
+P1955,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1952,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1951,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1923,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P1950,4,Local ISIS Fighter,2.0,1,1,1,3
+P1922,4,Local ISIS Fighter,1.0,1,1,1,4
+P1921,1,Peshmerga,4.0,0,0,0,3
+P1920,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1949,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1919,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1918,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1917,4,Local ISIS Fighter,1.0,1,1,1,2
+P1916,1,Peshmerga,4.0,0,0,0,1
+P1948,1,Peshmerga,4.0,0,0,0,2
+P1915,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P1914,4,Local ISIS Fighter,3.0,1,1,1,2
+P1913,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1947,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P1946,1,Peshmerga,4.0,0,0,0,2
+P1912,1,Peshmerga,4.0,0,0,0,3
+P1911,4,Local ISIS Fighter,3.0,1,1,1,1
+P1910,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1945,4,Local ISIS Fighter,1.0,1,1,1,4
+P1909,1,Peshmerga,4.0,0,0,0,4
+P1908,4,Local ISIS Fighter,1.0,1,1,1,2
+P1944,1,Peshmerga,4.0,0,0,0,2
+P1907,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1906,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1905,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1943,1,Peshmerga,4.0,0,0,0,1
+P1942,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1904,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1903,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1902,4,Local ISIS Fighter,2.0,1,1,1,2
+P1901,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1941,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1940,4,Local ISIS Fighter,1.0,1,1,1,3
+P1900,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1939,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1938,1,Peshmerga,4.0,0,0,0,1
+P1899,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1898,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P1937,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P1936,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1897,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P1935,4,Local ISIS Fighter,3.0,1,1,1,3
+P1934,1,Peshmerga,4.0,0,0,0,1
+P1896,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1895,1,Peshmerga,4.0,0,0,0,1
+P1894,4,Local ISIS Fighter,4.0,1,1,1,1
+P1893,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1892,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1891,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1933,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1890,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1932,1,Peshmerga,4.0,0,0,0,3
+P1931,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1889,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1888,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1887,4,Local ISIS Fighter,4.0,1,1,1,2
+P1930,4,Local ISIS Fighter,4.0,1,1,1,3
+P1886,1,Peshmerga,4.0,0,0,0,2
+P1885,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1929,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1884,4,Local ISIS Fighter,1.0,1,1,1,4
+P1883,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1882,1,Peshmerga,4.0,0,0,0,1
+P1928,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1927,3,Sunni Arab Collaborator,1.0,1,1,0,4
+P1881,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P1926,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1925,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P1924,1,Peshmerga,4.0,0,0,0,1
+P1880,4,Local ISIS Fighter,3.0,1,1,1,2
+P1877,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1879,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1876,1,Peshmerga,4.0,0,0,0,2
+P1878,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1875,1,Peshmerga,4.0,0,0,0,3
+P1874,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1873,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1872,4,Local ISIS Fighter,4.0,1,1,1,5
+P1871,4,Local ISIS Fighter,1.0,1,1,1,1
+P1870,4,Local ISIS Fighter,3.0,1,1,1,3
+P1869,1,Peshmerga,4.0,0,0,0,1
+P1868,4,Local ISIS Fighter,1.0,1,1,1,1
+P1867,1,Peshmerga,4.0,0,0,0,5
+P1864,4,Local ISIS Fighter,1.0,1,1,1,2
+P1866,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1865,4,Local ISIS Fighter,2.0,1,1,1,4
+P1833,4,Local ISIS Fighter,4.0,1,1,1,3
+P1832,4,Local ISIS Fighter,2.0,1,1,1,5
+P1831,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1863,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P1862,4,Local ISIS Fighter,2.0,1,1,1,2
+P1830,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1861,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1829,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1828,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1826,1,Peshmerga,4.0,0,0,0,2
+P1827,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1860,4,Local ISIS Fighter,3.0,1,1,1,3
+P1825,1,Peshmerga,4.0,0,0,0,3
+P1824,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1859,2,Displaced Sunni Arab,3.0,1,0,0,5
+P1858,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1823,4,Local ISIS Fighter,2.0,1,1,1,2
+P1822,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1820,4,Local ISIS Fighter,3.0,1,1,1,5
+P1819,1,Peshmerga,4.0,0,0,0,1
+P1821,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1818,1,Peshmerga,4.0,0,0,0,1
+P1857,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1856,4,Local ISIS Fighter,4.0,1,1,1,1
+P1816,4,Local ISIS Fighter,1.0,1,1,1,2
+P1815,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P1814,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1813,1,Peshmerga,4.0,0,0,0,3
+P1855,1,Peshmerga,1.0,0,0,0,1
+P1854,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1853,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1852,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1850,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1851,4,Local ISIS Fighter,1.0,1,1,1,4
+P1812,4,Local ISIS Fighter,3.0,1,1,1,5
+P1811,4,Local ISIS Fighter,3.0,1,1,1,5
+P1849,1,Peshmerga,4.0,0,0,0,2
+P1848,1,Peshmerga,4.0,0,0,0,1
+P1847,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1810,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1846,4,Local ISIS Fighter,4.0,1,1,1,3
+P1809,2,Displaced Sunni Arab,3.0,1,0,0,3
+P1808,4,Local ISIS Fighter,3.0,1,1,1,5
+P1843,1,Peshmerga,4.0,0,0,0,3
+P1845,4,Local ISIS Fighter,4.0,1,1,1,1
+P1842,4,Local ISIS Fighter,2.0,1,1,1,3
+P1844,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1807,1,Peshmerga,4.0,0,0,0,3
+P1805,5,Foreign ISIS Fighter,1.0,1,0,1,4
+P1806,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1804,1,Peshmerga,4.0,0,0,0,1
+P1840,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1841,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1802,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1803,1,Peshmerga,4.0,0,0,0,1
+P1801,4,Local ISIS Fighter,2.0,1,1,1,3
+P1839,4,Local ISIS Fighter,3.0,1,1,1,3
+P1838,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P1837,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1799,1,Peshmerga,4.0,0,0,0,2
+P1798,4,Local ISIS Fighter,2.0,1,1,1,2
+P1834,1,Peshmerga,4.0,0,0,0,2
+P1836,1,Peshmerga,4.0,0,0,0,3
+P1835,4,Local ISIS Fighter,3.0,1,1,1,4
+P1797,4,Local ISIS Fighter,4.0,1,1,1,3
+P1796,4,Local ISIS Fighter,1.0,1,1,1,5
+P1795,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1794,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1793,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1792,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1791,1,Peshmerga,4.0,0,0,0,3
+P1790,3,Sunni Arab Collaborator,2.0,1,1,0,4
+P1789,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1788,1,Peshmerga,4.0,0,0,0,3
+P1787,4,Local ISIS Fighter,2.0,1,1,1,3
+P1786,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1785,4,Local ISIS Fighter,4.0,1,1,1,2
+P1784,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1783,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1782,1,Peshmerga,4.0,0,0,0,1
+P1781,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1732,4,Local ISIS Fighter,3.0,1,1,1,3
+P1779,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P1729,1,Peshmerga,4.0,0,0,0,4
+P1731,4,Local ISIS Fighter,1.0,1,1,1,1
+P1780,1,Peshmerga,4.0,0,0,0,1
+P1778,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1730,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1777,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1776,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P1775,1,Peshmerga,4.0,0,0,0,2
+P1773,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P1728,4,Local ISIS Fighter,3.0,1,1,1,3
+P1774,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1772,4,Local ISIS Fighter,4.0,1,1,1,3
+P1771,2,Displaced Sunni Arab,3.0,1,0,0,5
+P1770,4,Local ISIS Fighter,2.0,1,1,1,2
+P1769,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1727,4,Local ISIS Fighter,4.0,1,1,1,3
+P1724,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1726,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1725,4,Local ISIS Fighter,1.0,1,1,1,3
+P1723,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1768,4,Local ISIS Fighter,4.0,1,1,1,2
+P1767,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1766,1,Peshmerga,4.0,0,0,0,1
+P1722,5,Foreign ISIS Fighter,3.0,1,0,1,4
+P1765,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1764,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1721,4,Local ISIS Fighter,3.0,1,1,1,1
+P1720,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1719,4,Local ISIS Fighter,4.0,1,1,1,3
+P1718,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1763,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1762,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1717,4,Local ISIS Fighter,4.0,1,1,1,2
+P1761,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1760,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P1716,4,Local ISIS Fighter,1.0,1,1,1,5
+P1715,5,Foreign ISIS Fighter,1.0,1,0,1,5
+P1758,1,Peshmerga,4.0,0,0,0,1
+P1759,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1757,1,Peshmerga,4.0,0,0,0,4
+P1714,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1713,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1712,2,Displaced Sunni Arab,3.0,1,0,0,3
+P1711,1,Peshmerga,4.0,0,0,0,4
+P1755,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P1754,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1710,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1709,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1753,1,Peshmerga,4.0,0,0,0,3
+P1751,5,Foreign ISIS Fighter,4.0,1,0,1,4
+P1752,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1708,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1750,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1749,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1748,4,Local ISIS Fighter,1.0,1,1,1,1
+P1707,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1706,2,Displaced Sunni Arab,3.0,1,0,0,1
+P1747,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1705,3,Sunni Arab Collaborator,3.0,1,1,0,4
+P1746,2,Displaced Sunni Arab,2.0,1,0,0,3
+P1745,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1744,4,Local ISIS Fighter,4.0,1,1,1,3
+P1742,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1741,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1740,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1743,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1739,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P1738,2,Displaced Sunni Arab,1.0,1,0,0,5
+P1737,1,Peshmerga,4.0,0,0,0,1
+P1736,2,Displaced Sunni Arab,3.0,1,0,0,5
+P1735,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P1704,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1734,4,Local ISIS Fighter,3.0,1,1,1,2
+P1703,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1733,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1701,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1700,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1699,4,Local ISIS Fighter,1.0,1,1,1,1
+P1698,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1697,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1696,5,Foreign ISIS Fighter,2.0,1,0,1,2
+P1695,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1693,4,Local ISIS Fighter,2.0,1,1,1,3
+P1694,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1692,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1691,2,Displaced Sunni Arab,3.0,1,0,0,1
+P1690,4,Local ISIS Fighter,2.0,1,1,1,3
+P1689,2,Displaced Sunni Arab,3.0,1,0,0,5
+P1688,2,Displaced Sunni Arab,2.0,1,0,0,5
+P1685,1,Peshmerga,4.0,0,0,0,2
+P1687,1,Peshmerga,4.0,0,0,0,4
+P1684,4,Local ISIS Fighter,1.0,1,1,1,2
+P1686,5,Foreign ISIS Fighter,3.0,1,0,1,4
+P1683,4,Local ISIS Fighter,2.0,1,1,1,5
+P1682,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1681,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P1680,3,Sunni Arab Collaborator,3.0,1,1,0,4
+P1679,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P1677,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1678,1,Peshmerga,4.0,0,0,0,1
+P1675,4,Local ISIS Fighter,1.0,1,1,1,5
+P1630,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1676,1,Peshmerga,4.0,0,0,0,4
+P1629,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1628,1,Peshmerga,4.0,0,0,0,5
+P1674,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P1673,4,Local ISIS Fighter,3.0,1,1,1,3
+P1672,4,Local ISIS Fighter,2.0,1,1,1,1
+P1671,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1670,1,Peshmerga,4.0,0,0,0,5
+P1627,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P1626,2,Displaced Sunni Arab,1.0,1,0,0,3
+P1669,3,Sunni Arab Collaborator,3.0,1,1,0,4
+P1668,4,Local ISIS Fighter,1.0,1,1,1,4
+P1667,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1666,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P1665,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1625,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1664,5,Foreign ISIS Fighter,3.0,1,0,1,4
+P1662,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1661,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1624,4,Local ISIS Fighter,3.0,1,1,1,5
+P1663,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1660,1,Peshmerga,4.0,0,0,0,1
+P1623,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1622,2,Displaced Sunni Arab,3.0,1,0,0,3
+P1659,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1657,1,Peshmerga,4.0,0,0,0,3
+P1658,1,Peshmerga,4.0,0,0,0,3
+P1621,1,Peshmerga,4.0,0,0,0,1
+P1620,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1619,1,Peshmerga,4.0,0,0,0,2
+P1618,4,Local ISIS Fighter,4.0,1,1,1,3
+P1656,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1617,1,Peshmerga,4.0,0,0,0,4
+P1616,4,Local ISIS Fighter,3.0,1,1,1,1
+P1615,1,Peshmerga,4.0,0,0,0,3
+P1614,1,Peshmerga,4.0,0,0,0,3
+P1655,1,Peshmerga,4.0,0,0,0,2
+P1613,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P1612,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1611,4,Local ISIS Fighter,1.0,1,1,1,3
+P1654,1,Peshmerga,4.0,0,0,0,1
+P1653,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1652,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P1610,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P1609,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1651,4,Local ISIS Fighter,4.0,1,1,1,3
+P1606,1,Peshmerga,4.0,0,0,0,2
+P1608,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P1607,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1605,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1604,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1603,4,Local ISIS Fighter,4.0,1,1,1,2
+P1602,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1650,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1601,1,Peshmerga,4.0,0,0,0,2
+P1649,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P1598,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1600,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1647,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1599,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1646,4,Local ISIS Fighter,4.0,1,1,1,3
+P1648,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P1597,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1645,1,Peshmerga,4.0,0,0,0,3
+P1644,4,Local ISIS Fighter,4.0,1,1,1,1
+P1643,1,Peshmerga,4.0,0,0,0,4
+P1642,1,Peshmerga,4.0,0,0,0,1
+P1641,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1640,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1596,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1639,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1638,1,Peshmerga,4.0,0,0,0,4
+P1637,4,Local ISIS Fighter,1.0,1,1,1,5
+P1595,1,Peshmerga,4.0,0,0,0,1
+P1636,1,Peshmerga,4.0,0,0,0,2
+P1635,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1634,4,Local ISIS Fighter,1.0,1,1,1,5
+P1594,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P1633,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1593,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1632,5,Foreign ISIS Fighter,4.0,1,0,1,4
+P1631,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1592,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1591,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1590,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1589,4,Local ISIS Fighter,1.0,1,1,1,3
+P1588,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P1587,1,Peshmerga,4.0,0,0,0,1
+P1584,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P1583,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P1586,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1582,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1585,1,Peshmerga,4.0,0,0,0,3
+P1581,4,Local ISIS Fighter,4.0,1,1,1,3
+P1580,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1579,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1578,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1577,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1576,3,Sunni Arab Collaborator,2.0,1,1,0,4
+P1575,5,Foreign ISIS Fighter,4.0,1,0,1,4
+P1574,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1544,1,Peshmerga,4.0,0,0,0,5
+P1573,4,Local ISIS Fighter,1.0,1,1,1,3
+P1572,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P1543,1,Peshmerga,4.0,0,0,0,3
+P1542,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1541,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1540,1,Peshmerga,4.0,0,0,0,5
+P1539,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1571,4,Local ISIS Fighter,2.0,1,1,1,2
+P1538,1,Peshmerga,4.0,0,0,0,3
+P1537,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1536,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1535,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1570,4,Local ISIS Fighter,2.0,1,1,1,5
+P1569,1,Peshmerga,4.0,0,0,0,1
+P1568,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P1534,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1532,4,Local ISIS Fighter,2.0,1,1,1,3
+P1533,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1567,4,Local ISIS Fighter,3.0,1,1,1,3
+P1531,4,Local ISIS Fighter,3.0,1,1,1,1
+P1566,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1530,1,Peshmerga,4.0,0,0,0,1
+P1528,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1529,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1564,5,Foreign ISIS Fighter,1.0,1,0,1,5
+P1565,1,Peshmerga,4.0,0,0,0,1
+P1527,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1563,4,Local ISIS Fighter,3.0,1,1,1,1
+P1562,4,Local ISIS Fighter,2.0,1,1,1,3
+P1561,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1526,1,Peshmerga,4.0,0,0,0,3
+P1525,1,Peshmerga,4.0,0,0,0,3
+P1524,4,Local ISIS Fighter,3.0,1,1,1,3
+P1523,1,Peshmerga,4.0,0,0,0,1
+P1560,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1522,1,Peshmerga,4.0,0,0,0,5
+P1521,4,Local ISIS Fighter,4.0,1,1,1,5
+P1559,1,Peshmerga,4.0,0,0,0,2
+P1520,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1558,4,Local ISIS Fighter,4.0,1,1,1,2
+P1557,4,Local ISIS Fighter,4.0,1,1,1,2
+P1518,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1517,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1519,4,Local ISIS Fighter,2.0,1,1,1,3
+P1556,1,Peshmerga,4.0,0,0,0,1
+P1555,1,Peshmerga,4.0,0,0,0,3
+P1516,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1515,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1554,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1553,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1551,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1552,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P1514,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1513,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P1512,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1511,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1510,1,Peshmerga,3.0,0,0,0,2
+P1509,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P1508,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1506,1,Peshmerga,4.0,0,0,0,2
+P1507,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1550,1,Peshmerga,4.0,0,0,0,3
+P1505,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1549,4,Local ISIS Fighter,1.0,1,1,1,1
+P1548,1,Peshmerga,4.0,0,0,0,2
+P1545,1,Peshmerga,4.0,0,0,0,2
+P1547,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P1546,4,Local ISIS Fighter,4.0,1,1,1,3
+P1504,1,Peshmerga,4.0,0,0,0,5
+P1503,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1502,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1500,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1501,4,Local ISIS Fighter,4.0,1,1,1,2
+P1499,1,Peshmerga,4.0,0,0,0,3
+P1498,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P1497,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1496,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1495,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1494,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1493,1,Peshmerga,4.0,0,0,0,3
+P1491,4,Local ISIS Fighter,1.0,1,1,1,5
+P1492,1,Peshmerga,4.0,0,0,0,3
+P1490,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1489,1,Peshmerga,4.0,0,0,0,3
+P1488,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P1487,1,Peshmerga,4.0,0,0,0,2
+P1486,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1485,4,Local ISIS Fighter,1.0,1,1,1,2
+P1484,4,Local ISIS Fighter,2.0,1,1,1,4
+P1483,4,Local ISIS Fighter,3.0,1,1,1,2
+P1482,4,Local ISIS Fighter,4.0,1,1,1,2
+P1450,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1481,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1451,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1480,1,Peshmerga,4.0,0,0,0,5
+P1479,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P1478,1,Peshmerga,4.0,0,0,0,3
+P1449,4,Local ISIS Fighter,4.0,1,1,1,5
+P1477,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1445,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1475,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1448,1,Peshmerga,4.0,0,0,0,1
+P1447,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1446,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1476,1,Peshmerga,4.0,0,0,0,2
+P1474,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1444,4,Local ISIS Fighter,1.0,1,1,1,2
+P1442,1,Peshmerga,4.0,0,0,0,2
+P1443,1,Peshmerga,4.0,0,0,0,1
+P1473,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1472,4,Local ISIS Fighter,4.0,1,1,1,2
+P1441,4,Local ISIS Fighter,2.0,1,1,1,1
+P1438,1,Peshmerga,4.0,0,0,0,5
+P1440,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1439,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1437,4,Local ISIS Fighter,3.0,1,1,1,3
+P1470,4,Local ISIS Fighter,3.0,1,1,1,4
+P1435,4,Local ISIS Fighter,1.0,1,1,1,5
+P1436,4,Local ISIS Fighter,4.0,1,1,1,1
+P1469,4,Local ISIS Fighter,1.0,1,1,1,5
+P1471,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1433,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1434,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P1432,4,Local ISIS Fighter,1.0,1,1,1,2
+P1468,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1430,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1429,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P1431,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1467,1,Peshmerga,4.0,0,0,0,1
+P1466,1,Peshmerga,4.0,0,0,0,1
+P1465,4,Local ISIS Fighter,4.0,1,1,1,2
+P1428,4,Local ISIS Fighter,4.0,1,1,1,3
+P1427,1,Peshmerga,4.0,0,0,0,5
+P1426,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1425,4,Local ISIS Fighter,3.0,1,1,1,4
+P1424,1,Peshmerga,4.0,0,0,0,3
+P1464,4,Local ISIS Fighter,1.0,1,1,1,1
+P1423,1,Peshmerga,4.0,0,0,0,2
+P1463,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1462,4,Local ISIS Fighter,1.0,1,1,1,4
+P1461,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1422,2,Displaced Sunni Arab,1.0,1,0,0,3
+P1421,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1420,4,Local ISIS Fighter,4.0,1,1,1,3
+P1460,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1459,1,Peshmerga,4.0,0,0,0,4
+P1458,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1419,1,Peshmerga,4.0,0,0,0,3
+P1457,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1417,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1456,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P1418,4,Local ISIS Fighter,4.0,1,1,1,2
+P1416,4,Local ISIS Fighter,4.0,1,1,1,2
+P1455,1,Peshmerga,4.0,0,0,0,5
+P1415,1,Peshmerga,4.0,0,0,0,1
+P1414,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1453,1,Peshmerga,4.0,0,0,0,2
+P1454,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1452,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1413,2,Displaced Sunni Arab,1.0,1,0,0,3
+P1412,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1411,1,Peshmerga,4.0,0,0,0,3
+P1410,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1409,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1408,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1407,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1406,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1405,4,Local ISIS Fighter,4.0,1,1,1,3
+P1404,1,Peshmerga,4.0,0,0,0,3
+P1403,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P1402,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1400,1,Peshmerga,4.0,0,0,0,3
+P1399,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1398,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1401,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1396,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P1397,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P1349,4,Local ISIS Fighter,1.0,1,1,1,3
+P1348,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1395,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P1347,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1345,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P1346,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1394,4,Local ISIS Fighter,3.0,1,1,1,2
+P1393,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1344,1,Peshmerga,4.0,0,0,0,2
+P1392,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1391,4,Local ISIS Fighter,1.0,1,1,1,1
+P1343,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1390,3,Sunni Arab Collaborator,1.0,1,1,0,4
+P1341,4,Local ISIS Fighter,1.0,1,1,1,3
+P1387,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1389,1,Peshmerga,4.0,0,0,0,2
+P1386,4,Local ISIS Fighter,4.0,1,1,1,2
+P1388,4,Local ISIS Fighter,1.0,1,1,1,1
+P1342,1,Peshmerga,4.0,0,0,0,5
+P1339,5,Foreign ISIS Fighter,3.0,1,0,1,4
+P1340,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1338,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1337,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P1382,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P1385,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1335,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1384,4,Local ISIS Fighter,4.0,1,1,1,3
+P1383,4,Local ISIS Fighter,1.0,1,1,1,5
+P1336,4,Local ISIS Fighter,4.0,1,1,1,5
+P1333,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1381,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P1334,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1332,1,Peshmerga,4.0,0,0,0,1
+P1380,3,Sunni Arab Collaborator,2.0,1,1,0,4
+P1331,1,Peshmerga,4.0,0,0,0,2
+P1379,4,Local ISIS Fighter,4.0,1,1,1,3
+P1330,1,Peshmerga,4.0,0,0,0,1
+P1329,4,Local ISIS Fighter,4.0,1,1,1,4
+P1328,1,Peshmerga,4.0,0,0,0,3
+P1377,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1378,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P1376,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1375,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1327,1,Peshmerga,4.0,0,0,0,1
+P1374,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1326,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1325,4,Local ISIS Fighter,3.0,1,1,1,1
+P1373,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1372,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1371,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1324,1,Peshmerga,4.0,0,0,0,1
+P1370,4,Local ISIS Fighter,1.0,1,1,1,4
+P1323,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P1369,4,Local ISIS Fighter,1.0,1,1,1,4
+P1368,4,Local ISIS Fighter,4.0,1,1,1,3
+P1322,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1321,4,Local ISIS Fighter,4.0,1,1,1,3
+P1320,1,Peshmerga,4.0,0,0,0,2
+P1319,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P1367,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1318,4,Local ISIS Fighter,3.0,1,1,1,1
+P1366,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1365,3,Sunni Arab Collaborator,3.0,1,1,0,4
+P1316,4,Local ISIS Fighter,1.0,1,1,1,1
+P1317,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1315,4,Local ISIS Fighter,3.0,1,1,1,4
+P1314,1,Peshmerga,4.0,0,0,0,1
+P1364,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1313,4,Local ISIS Fighter,4.0,1,1,1,1
+P1363,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1362,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1360,1,Peshmerga,4.0,0,0,0,1
+P1361,1,Peshmerga,4.0,0,0,0,3
+P1312,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1357,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P1359,1,Peshmerga,4.0,0,0,0,2
+P1356,1,Peshmerga,4.0,0,0,0,3
+P1311,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1358,4,Local ISIS Fighter,1.0,1,1,1,5
+P1310,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1309,1,Peshmerga,4.0,0,0,0,2
+P1308,1,Peshmerga,4.0,0,0,0,1
+P1355,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1307,1,Peshmerga,4.0,0,0,0,1
+P1354,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1353,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P1352,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1351,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P1350,4,Local ISIS Fighter,1.0,1,1,1,2
+P1306,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P1305,1,Peshmerga,4.0,0,0,0,4
+P1304,4,Local ISIS Fighter,1.0,1,1,1,1
+P1303,4,Local ISIS Fighter,4.0,1,1,1,3
+P1302,1,Peshmerga,4.0,0,0,0,4
+P1301,2,Displaced Sunni Arab,3.0,1,0,0,5
+P1300,2,Displaced Sunni Arab,1.0,1,0,0,5
+P1299,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1296,4,Local ISIS Fighter,3.0,1,1,1,1
+P1298,1,Peshmerga,4.0,0,0,0,3
+P1295,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P1297,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P1294,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1293,4,Local ISIS Fighter,1.0,1,1,1,5
+P1292,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1291,1,Peshmerga,4.0,0,0,0,2
+P1290,1,Peshmerga,4.0,0,0,0,3
+P1253,4,Local ISIS Fighter,1.0,1,1,1,3
+P1251,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1289,1,Peshmerga,4.0,0,0,0,5
+P1252,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1288,1,Peshmerga,4.0,0,0,0,2
+P1249,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P1250,4,Local ISIS Fighter,4.0,1,1,1,2
+P1287,4,Local ISIS Fighter,4.0,1,1,1,3
+P1286,1,Peshmerga,1.0,0,0,0,1
+P1285,4,Local ISIS Fighter,4.0,1,1,1,5
+P1284,4,Local ISIS Fighter,4.0,1,1,1,1
+P1248,4,Local ISIS Fighter,3.0,1,1,1,5
+P1247,4,Local ISIS Fighter,2.0,1,1,1,2
+P1283,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1246,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P1282,1,Peshmerga,4.0,0,0,0,1
+P1245,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P1244,1,Peshmerga,4.0,0,0,0,2
+P1281,4,Local ISIS Fighter,1.0,1,1,1,5
+P1243,4,Local ISIS Fighter,4.0,1,1,1,2
+P1242,4,Local ISIS Fighter,3.0,1,1,1,4
+P1241,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1240,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1239,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P1238,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1279,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1237,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1236,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P1280,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1278,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P1277,1,Peshmerga,4.0,0,0,0,1
+P1235,1,Peshmerga,4.0,0,0,0,3
+P1234,1,Peshmerga,4.0,0,0,0,5
+P1276,4,Local ISIS Fighter,2.0,1,1,1,5
+P1233,4,Local ISIS Fighter,4.0,1,1,1,1
+P1232,4,Local ISIS Fighter,2.0,1,1,1,3
+P1275,1,Peshmerga,4.0,0,0,0,5
+P1231,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P1230,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1273,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1272,1,Peshmerga,4.0,0,0,0,2
+P1229,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1271,4,Local ISIS Fighter,2.0,1,1,1,3
+P1228,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1227,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1226,5,Foreign ISIS Fighter,1.0,1,0,1,5
+P1225,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1270,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1224,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1223,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1269,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1222,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1268,1,Peshmerga,4.0,0,0,0,1
+P1221,1,Peshmerga,4.0,0,0,0,1
+P1267,1,Peshmerga,4.0,0,0,0,2
+P1220,2,Displaced Sunni Arab,3.0,1,0,0,5
+P1219,4,Local ISIS Fighter,1.0,1,1,1,2
+P1218,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1266,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1264,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P1265,4,Local ISIS Fighter,4.0,1,1,1,2
+P1217,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1263,4,Local ISIS Fighter,1.0,1,1,1,1
+P1262,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1216,1,Peshmerga,4.0,0,0,0,5
+P1260,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1261,1,Peshmerga,4.0,0,0,0,3
+P1215,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1259,1,Peshmerga,4.0,0,0,0,2
+P1258,5,Foreign ISIS Fighter,4.0,1,0,1,4
+P1257,4,Local ISIS Fighter,4.0,1,1,1,1
+P1214,4,Local ISIS Fighter,1.0,1,1,1,1
+P1256,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1255,1,Peshmerga,4.0,0,0,0,5
+P1254,1,Peshmerga,4.0,0,0,0,2
+P1213,3,Sunni Arab Collaborator,1.0,1,1,0,4
+P1212,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1211,1,Peshmerga,4.0,0,0,0,2
+P1210,4,Local ISIS Fighter,3.0,1,1,1,3
+P1209,4,Local ISIS Fighter,2.0,1,1,1,1
+P1208,4,Local ISIS Fighter,1.0,1,1,1,4
+P1207,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1205,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1206,4,Local ISIS Fighter,2.0,1,1,1,5
+P1204,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1203,4,Local ISIS Fighter,4.0,1,1,1,2
+P1202,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1201,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1200,4,Local ISIS Fighter,1.0,1,1,1,1
+P1199,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1157,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1198,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P1156,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P1197,1,Peshmerga,4.0,0,0,0,2
+P1155,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1154,4,Local ISIS Fighter,4.0,1,1,1,2
+P1153,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1152,4,Local ISIS Fighter,1.0,1,1,1,1
+P1196,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P1195,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1150,4,Local ISIS Fighter,4.0,1,1,1,2
+P1194,4,Local ISIS Fighter,3.0,1,1,1,3
+P1149,1,Peshmerga,4.0,0,0,0,2
+P1151,1,Peshmerga,4.0,0,0,0,5
+P1148,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1193,1,Peshmerga,4.0,0,0,0,2
+P1192,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1191,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P1190,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1189,1,Peshmerga,4.0,0,0,0,3
+P1188,1,Peshmerga,4.0,0,0,0,5
+P1187,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1186,1,Peshmerga,4.0,0,0,0,4
+P1147,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1185,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P1145,1,Peshmerga,4.0,0,0,0,1
+P1183,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1146,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1184,4,Local ISIS Fighter,1.0,1,1,1,2
+P1182,4,Local ISIS Fighter,2.0,1,1,1,1
+P1181,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P1144,1,Peshmerga,4.0,0,0,0,3
+P1143,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1142,1,Peshmerga,4.0,0,0,0,5
+P1140,4,Local ISIS Fighter,2.0,1,1,1,2
+P1141,4,Local ISIS Fighter,1.0,1,1,1,3
+P1180,1,Peshmerga,4.0,0,0,0,1
+P1139,1,Peshmerga,4.0,0,0,0,1
+P1138,1,Peshmerga,4.0,0,0,0,3
+P1137,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1179,4,Local ISIS Fighter,1.0,1,1,1,4
+P1136,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1178,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1176,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P1177,4,Local ISIS Fighter,1.0,1,1,1,5
+P1135,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1134,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1175,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1174,1,Peshmerga,4.0,0,0,0,4
+P1173,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P1172,1,Peshmerga,4.0,0,0,0,2
+P1133,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1169,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1132,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P1171,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1131,2,Displaced Sunni Arab,3.0,1,0,0,5
+P1170,2,Displaced Sunni Arab,2.0,1,0,0,5
+P1129,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1168,1,Peshmerga,4.0,0,0,0,3
+P1130,4,Local ISIS Fighter,4.0,1,1,1,2
+P1167,1,Peshmerga,4.0,0,0,0,4
+P1166,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1165,4,Local ISIS Fighter,1.0,1,1,1,2
+P1127,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1126,1,Peshmerga,3.0,0,0,0,3
+P1128,1,Peshmerga,4.0,0,0,0,2
+P1164,4,Local ISIS Fighter,4.0,1,1,1,2
+P1163,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P1162,1,Peshmerga,4.0,0,0,0,3
+P1161,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1160,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1124,4,Local ISIS Fighter,4.0,1,1,1,2
+P1125,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1159,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1158,1,Peshmerga,4.0,0,0,0,2
+P1123,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P1122,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1121,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1120,4,Local ISIS Fighter,3.0,1,1,1,1
+P1118,4,Local ISIS Fighter,4.0,1,1,1,3
+P1119,1,Peshmerga,4.0,0,0,0,2
+P1117,4,Local ISIS Fighter,1.0,1,1,1,1
+P1116,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1115,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1114,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1113,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1112,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1111,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1110,4,Local ISIS Fighter,4.0,1,1,1,1
+P1109,4,Local ISIS Fighter,4.0,1,1,1,3
+P1107,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P1108,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1106,1,Peshmerga,4.0,0,0,0,2
+P1105,1,Peshmerga,4.0,0,0,0,1
+P1067,4,Local ISIS Fighter,1.0,1,1,1,4
+P1066,1,Peshmerga,4.0,0,0,0,1
+P1065,1,Peshmerga,4.0,0,0,0,3
+P1064,1,Peshmerga,4.0,0,0,0,3
+P1103,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1104,1,Peshmerga,4.0,0,0,0,2
+P1062,4,Local ISIS Fighter,4.0,1,1,1,2
+P1063,1,Peshmerga,4.0,0,0,0,4
+P1061,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1102,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P1060,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P1101,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P1059,4,Local ISIS Fighter,4.0,1,1,1,2
+P1100,4,Local ISIS Fighter,1.0,1,1,1,1
+P1058,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P1056,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1057,1,Peshmerga,4.0,0,0,0,3
+P1055,4,Local ISIS Fighter,4.0,1,1,1,5
+P1054,1,Peshmerga,4.0,0,0,0,2
+P1098,2,Displaced Sunni Arab,1.0,1,0,0,1
+P1097,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P1099,1,Peshmerga,4.0,0,0,0,3
+P1053,1,Peshmerga,4.0,0,0,0,2
+P1096,4,Local ISIS Fighter,4.0,1,1,1,3
+P1052,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1051,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1095,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1050,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1094,4,Local ISIS Fighter,1.0,1,1,1,2
+P1049,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1048,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P1093,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P1046,4,Local ISIS Fighter,4.0,1,1,1,3
+P1047,1,Peshmerga,4.0,0,0,0,1
+P1045,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1044,4,Local ISIS Fighter,1.0,1,1,1,1
+P1092,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1043,4,Local ISIS Fighter,4.0,1,1,1,3
+P1042,2,Displaced Sunni Arab,2.0,1,0,0,3
+P1091,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1041,1,Peshmerga,4.0,0,0,0,2
+P1090,1,Peshmerga,4.0,0,0,0,3
+P1040,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1089,4,Local ISIS Fighter,4.0,1,1,1,3
+P1088,1,Peshmerga,4.0,0,0,0,3
+P1038,4,Local ISIS Fighter,4.0,1,1,1,5
+P1039,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1037,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1087,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P1086,1,Peshmerga,4.0,0,0,0,5
+P1036,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1085,4,Local ISIS Fighter,1.0,1,1,1,3
+P1084,1,Peshmerga,4.0,0,0,0,3
+P1035,1,Peshmerga,4.0,0,0,0,1
+P1083,1,Peshmerga,4.0,0,0,0,3
+P1034,4,Local ISIS Fighter,1.0,1,1,1,2
+P1082,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1033,4,Local ISIS Fighter,1.0,1,1,1,2
+P1081,2,Displaced Sunni Arab,3.0,1,0,0,5
+P1032,1,Peshmerga,4.0,0,0,0,1
+P1080,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1031,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P1029,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1030,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P1079,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P1078,1,Peshmerga,4.0,0,0,0,1
+P1077,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1074,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P1028,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P1076,4,Local ISIS Fighter,4.0,1,1,1,2
+P1027,1,Peshmerga,4.0,0,0,0,2
+P1075,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P1073,1,Peshmerga,4.0,0,0,0,5
+P1072,2,Displaced Sunni Arab,4.0,1,0,0,2
+P1026,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1071,1,Peshmerga,4.0,0,0,0,1
+P1070,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P1025,2,Displaced Sunni Arab,4.0,1,0,0,1
+P1069,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1068,4,Local ISIS Fighter,4.0,1,1,1,2
+P1024,2,Displaced Sunni Arab,4.0,1,0,0,3
+P1023,1,Peshmerga,4.0,0,0,0,3
+P1022,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1021,3,Sunni Arab Collaborator,3.0,1,1,0,4
+P1020,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1019,4,Local ISIS Fighter,4.0,1,1,1,3
+P1018,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P1017,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1015,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P1016,4,Local ISIS Fighter,2.0,1,1,1,5
+P1013,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P1014,2,Displaced Sunni Arab,4.0,1,0,0,5
+P1012,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0978,4,Local ISIS Fighter,4.0,1,1,1,2
+P1010,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P1011,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P0979,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1009,4,Local ISIS Fighter,4.0,1,1,1,3
+P0977,1,Peshmerga,3.0,0,0,0,1
+P0976,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P1007,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P1008,1,Peshmerga,4.0,0,0,0,1
+P1006,4,Local ISIS Fighter,2.0,1,1,1,1
+P1005,1,Peshmerga,4.0,0,0,0,3
+P0975,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0973,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0974,4,Local ISIS Fighter,2.0,1,1,1,4
+P1004,1,Peshmerga,4.0,0,0,0,3
+P0972,4,Local ISIS Fighter,3.0,1,1,1,2
+P1002,1,Peshmerga,4.0,0,0,0,3
+P1001,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P1003,4,Local ISIS Fighter,1.0,1,1,1,1
+P1000,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0970,4,Local ISIS Fighter,4.0,1,1,1,3
+P0969,1,Peshmerga,4.0,0,0,0,3
+P0971,1,Peshmerga,4.0,0,0,0,3
+P0999,1,Peshmerga,4.0,0,0,0,5
+P0968,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P0998,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0967,4,Local ISIS Fighter,1.0,1,1,1,1
+P0997,4,Local ISIS Fighter,2.0,1,1,1,3
+P0996,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0966,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0965,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0964,1,Peshmerga,4.0,0,0,0,3
+P0995,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0963,1,Peshmerga,4.0,0,0,0,1
+P0994,5,Foreign ISIS Fighter,1.0,1,0,1,4
+P0962,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0961,4,Local ISIS Fighter,4.0,1,1,1,3
+P0993,4,Local ISIS Fighter,1.0,1,1,1,3
+P0959,4,Local ISIS Fighter,4.0,1,1,1,3
+P0960,4,Local ISIS Fighter,1.0,1,1,1,2
+P0958,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P0992,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0991,4,Local ISIS Fighter,4.0,1,1,1,3
+P0990,1,Peshmerga,4.0,0,0,0,3
+P0989,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P0956,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P0957,1,Peshmerga,3.0,0,0,0,5
+P0988,4,Local ISIS Fighter,1.0,1,1,1,2
+P0955,1,Peshmerga,4.0,0,0,0,3
+P0954,4,Local ISIS Fighter,4.0,1,1,1,1
+P0953,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0987,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0952,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P0986,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0951,1,Peshmerga,4.0,0,0,0,1
+P0950,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0949,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0948,4,Local ISIS Fighter,2.0,1,1,1,3
+P0985,2,Displaced Sunni Arab,2.0,1,0,0,5
+P0947,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P0946,2,Displaced Sunni Arab,2.0,1,0,0,3
+P0984,4,Local ISIS Fighter,1.0,1,1,1,4
+P0945,1,Peshmerga,4.0,0,0,0,2
+P0983,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0981,4,Local ISIS Fighter,3.0,1,1,1,3
+P0982,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0944,4,Local ISIS Fighter,4.0,1,1,1,2
+P0943,1,Peshmerga,4.0,0,0,0,3
+P0942,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P0941,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0980,1,Peshmerga,4.0,0,0,0,1
+P0940,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P0939,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0938,1,Peshmerga,4.0,0,0,0,3
+P0937,2,Displaced Sunni Arab,1.0,1,0,0,5
+P0936,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P0935,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P0934,5,Foreign ISIS Fighter,2.0,1,0,1,2
+P0933,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0932,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0931,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0930,4,Local ISIS Fighter,4.0,1,1,1,2
+P0929,1,Peshmerga,4.0,0,0,0,5
+P0928,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P0925,4,Local ISIS Fighter,1.0,1,1,1,2
+P0927,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P0926,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0924,4,Local ISIS Fighter,1.0,1,1,1,4
+P0923,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0878,1,Peshmerga,4.0,0,0,0,4
+P0877,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0922,1,Peshmerga,4.0,0,0,0,1
+P0921,4,Local ISIS Fighter,1.0,1,1,1,2
+P0876,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P0920,4,Local ISIS Fighter,1.0,1,1,1,5
+P0919,4,Local ISIS Fighter,4.0,1,1,1,1
+P0918,1,Peshmerga,4.0,0,0,0,3
+P0875,4,Local ISIS Fighter,1.0,1,1,1,1
+P0873,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P0874,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0916,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0872,1,Peshmerga,4.0,0,0,0,4
+P0917,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0915,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P0914,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0871,4,Local ISIS Fighter,4.0,1,1,1,3
+P0913,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P0870,4,Local ISIS Fighter,3.0,1,1,1,1
+P0869,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0868,3,Sunni Arab Collaborator,3.0,1,1,0,4
+P0912,4,Local ISIS Fighter,4.0,1,1,1,3
+P0910,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0867,1,Peshmerga,4.0,0,0,0,4
+P0866,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0911,1,Peshmerga,4.0,0,0,0,2
+P0865,4,Local ISIS Fighter,4.0,1,1,1,1
+P0864,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0909,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P0863,4,Local ISIS Fighter,4.0,1,1,1,4
+P0862,4,Local ISIS Fighter,1.0,1,1,1,4
+P0861,1,Peshmerga,4.0,0,0,0,3
+P0908,4,Local ISIS Fighter,4.0,1,1,1,2
+P0906,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0907,5,Foreign ISIS Fighter,1.0,1,0,1,4
+P0860,5,Foreign ISIS Fighter,2.0,1,0,1,2
+P0905,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P0904,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P0859,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0903,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0857,4,Local ISIS Fighter,1.0,1,1,1,5
+P0858,2,Displaced Sunni Arab,4.0,1,0,0,2
+P0902,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0899,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0898,1,Peshmerga,4.0,0,0,0,2
+P0901,4,Local ISIS Fighter,3.0,1,1,1,3
+P0900,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0856,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0897,2,Displaced Sunni Arab,3.0,1,0,0,5
+P0896,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0895,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0894,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0893,1,Peshmerga,4.0,0,0,0,2
+P0892,1,Peshmerga,4.0,0,0,0,1
+P0855,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0854,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0853,4,Local ISIS Fighter,3.0,1,1,1,5
+P0852,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P0851,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0891,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0890,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0850,1,Peshmerga,4.0,0,0,0,2
+P0889,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0849,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0888,1,Peshmerga,4.0,0,0,0,3
+P0887,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0846,2,Displaced Sunni Arab,3.0,1,0,0,1
+P0848,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P0886,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P0847,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P0845,4,Local ISIS Fighter,1.0,1,1,1,4
+P0885,1,Peshmerga,4.0,0,0,0,1
+P0884,2,Displaced Sunni Arab,4.0,1,0,0,2
+P0883,1,Peshmerga,4.0,0,0,0,3
+P0844,1,Peshmerga,4.0,0,0,0,3
+P0882,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P0881,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P0843,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0842,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0880,1,Peshmerga,4.0,0,0,0,1
+P0879,4,Local ISIS Fighter,1.0,1,1,1,3
+P0841,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0840,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0839,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P0836,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0835,4,Local ISIS Fighter,1.0,1,1,1,2
+P0838,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0837,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0834,4,Local ISIS Fighter,4.0,1,1,1,3
+P0833,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0832,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0831,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0830,4,Local ISIS Fighter,4.0,1,1,1,3
+P0829,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0828,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P0827,4,Local ISIS Fighter,1.0,1,1,1,2
+P0826,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0825,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0824,1,Peshmerga,4.0,0,0,0,1
+P0780,1,Peshmerga,4.0,0,0,0,2
+P0822,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0823,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0779,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0778,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P0821,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0820,4,Local ISIS Fighter,1.0,1,1,1,3
+P0775,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0777,4,Local ISIS Fighter,1.0,1,1,1,2
+P0776,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0774,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P0773,4,Local ISIS Fighter,1.0,1,1,1,3
+P0818,1,Peshmerga,4.0,0,0,0,3
+P0819,4,Local ISIS Fighter,2.0,1,1,1,1
+P0771,4,Local ISIS Fighter,2.0,1,1,1,5
+P0772,4,Local ISIS Fighter,1.0,1,1,1,5
+P0770,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0817,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0769,1,Peshmerga,4.0,0,0,0,1
+P0768,1,Peshmerga,4.0,0,0,0,3
+P0816,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P0767,1,Peshmerga,4.0,0,0,0,3
+P0766,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0814,1,Peshmerga,4.0,0,0,0,3
+P0812,1,Peshmerga,4.0,0,0,0,3
+P0811,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P0813,4,Local ISIS Fighter,1.0,1,1,1,5
+P0810,2,Displaced Sunni Arab,3.0,1,0,0,1
+P0765,4,Local ISIS Fighter,1.0,1,1,1,1
+P0764,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P0809,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P0763,5,Foreign ISIS Fighter,1.0,1,0,1,5
+P0762,1,Peshmerga,4.0,0,0,0,2
+P0761,4,Local ISIS Fighter,1.0,1,1,1,4
+P0760,4,Local ISIS Fighter,1.0,1,1,1,1
+P0808,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P0806,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0805,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0807,4,Local ISIS Fighter,3.0,1,1,1,3
+P0804,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0759,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0758,1,Peshmerga,4.0,0,0,0,3
+P0803,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P0802,1,Peshmerga,4.0,0,0,0,3
+P0757,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0756,1,Peshmerga,4.0,0,0,0,1
+P0755,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0800,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0801,1,Peshmerga,4.0,0,0,0,5
+P0799,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P0754,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P0753,4,Local ISIS Fighter,1.0,1,1,1,1
+P0798,4,Local ISIS Fighter,4.0,1,1,1,2
+P0797,4,Local ISIS Fighter,1.0,1,1,1,3
+P0796,4,Local ISIS Fighter,4.0,1,1,1,2
+P0795,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0794,4,Local ISIS Fighter,3.0,1,1,1,2
+P0793,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0792,1,Peshmerga,4.0,0,0,0,5
+P0752,1,Peshmerga,4.0,0,0,0,3
+P0791,1,Peshmerga,4.0,0,0,0,2
+P0751,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0789,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0790,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0788,1,Peshmerga,4.0,0,0,0,2
+P0749,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0750,4,Local ISIS Fighter,1.0,1,1,1,1
+P0787,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P0748,4,Local ISIS Fighter,2.0,1,1,1,5
+P0785,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0747,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0786,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P0746,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0784,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0782,4,Local ISIS Fighter,3.0,1,1,1,5
+P0745,1,Peshmerga,4.0,0,0,0,1
+P0783,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0743,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0781,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0742,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0741,1,Peshmerga,4.0,0,0,0,1
+P0740,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P0739,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P0738,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P0737,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0736,1,Peshmerga,4.0,0,0,0,5
+P0735,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0733,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P0732,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0734,1,Peshmerga,4.0,0,0,0,2
+P0731,1,Peshmerga,4.0,0,0,0,1
+P0730,4,Local ISIS Fighter,1.0,1,1,1,1
+P0728,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0729,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0726,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0703,3,Sunni Arab Collaborator,1.0,1,1,0,4
+P0727,5,Foreign ISIS Fighter,2.0,1,0,1,2
+P0725,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P0702,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0701,1,Peshmerga,4.0,0,0,0,1
+P0700,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0699,2,Displaced Sunni Arab,3.0,1,0,0,3
+P0698,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0697,4,Local ISIS Fighter,2.0,1,1,1,1
+P0696,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0723,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0722,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0721,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P0724,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0719,1,Peshmerga,4.0,0,0,0,2
+P0720,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P0695,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P0694,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0693,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P0718,2,Displaced Sunni Arab,1.0,1,0,0,3
+P0692,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0691,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0690,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0717,4,Local ISIS Fighter,1.0,1,1,1,1
+P0716,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0689,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0688,4,Local ISIS Fighter,1.0,1,1,1,5
+P0686,4,Local ISIS Fighter,2.0,1,1,1,5
+P0687,1,Peshmerga,4.0,0,0,0,3
+P0715,1,Peshmerga,4.0,0,0,0,2
+P0685,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0684,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P0683,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0682,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0681,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0680,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0679,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0714,1,Peshmerga,4.0,0,0,0,3
+P0678,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P0677,1,Peshmerga,4.0,0,0,0,1
+P0676,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0675,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0713,4,Local ISIS Fighter,4.0,1,1,1,5
+P0712,1,Peshmerga,4.0,0,0,0,3
+P0711,1,Peshmerga,4.0,0,0,0,5
+P0710,1,Peshmerga,4.0,0,0,0,5
+P0709,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0674,4,Local ISIS Fighter,4.0,1,1,1,3
+P0708,2,Displaced Sunni Arab,3.0,1,0,0,3
+P0673,4,Local ISIS Fighter,1.0,1,1,1,5
+P0707,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0670,1,Peshmerga,4.0,0,0,0,1
+P0672,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0706,1,Peshmerga,4.0,0,0,0,3
+P0671,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0669,4,Local ISIS Fighter,1.0,1,1,1,5
+P0668,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0666,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0665,1,Peshmerga,4.0,0,0,0,3
+P0664,4,Local ISIS Fighter,1.0,1,1,1,3
+P0667,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0705,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0663,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0661,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0662,1,Peshmerga,4.0,0,0,0,2
+P0704,4,Local ISIS Fighter,1.0,1,1,1,3
+P0660,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0659,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0658,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P0657,4,Local ISIS Fighter,3.0,1,1,1,4
+P0656,4,Local ISIS Fighter,4.0,1,1,1,5
+P0655,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P0654,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P0653,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0621,4,Local ISIS Fighter,1.0,1,1,1,1
+P0620,4,Local ISIS Fighter,1.0,1,1,1,1
+P0619,4,Local ISIS Fighter,3.0,1,1,1,3
+P0652,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0651,1,Peshmerga,4.0,0,0,0,5
+P0650,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P0649,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P0618,1,Peshmerga,4.0,0,0,0,2
+P0617,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P0616,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0614,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0615,1,Peshmerga,4.0,0,0,0,1
+P0648,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0647,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P0613,1,Peshmerga,4.0,0,0,0,4
+P0646,4,Local ISIS Fighter,4.0,1,1,1,3
+P0612,1,Peshmerga,4.0,0,0,0,3
+P0645,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P0611,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0610,1,Peshmerga,4.0,0,0,0,1
+P0643,1,Peshmerga,3.0,0,0,0,5
+P0644,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P0642,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0608,4,Local ISIS Fighter,3.0,1,1,1,3
+P0609,3,Sunni Arab Collaborator,4.0,1,1,0,4
+P0607,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P0606,4,Local ISIS Fighter,1.0,1,1,1,3
+P0641,1,Peshmerga,4.0,0,0,0,5
+P0640,1,Peshmerga,4.0,0,0,0,2
+P0605,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0639,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0604,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P0603,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P0638,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0602,1,Peshmerga,4.0,0,0,0,2
+P0601,4,Local ISIS Fighter,1.0,1,1,1,2
+P0636,1,Peshmerga,4.0,0,0,0,3
+P0637,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0635,1,Peshmerga,4.0,0,0,0,4
+P0634,1,Peshmerga,4.0,0,0,0,3
+P0633,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0632,3,Sunni Arab Collaborator,1.0,1,1,0,4
+P0600,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0631,1,Peshmerga,4.0,0,0,0,1
+P0599,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P0598,4,Local ISIS Fighter,2.0,1,1,1,2
+P0597,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0629,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P0596,1,Peshmerga,4.0,0,0,0,5
+P0630,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0592,1,Peshmerga,4.0,0,0,0,1
+P0595,4,Local ISIS Fighter,4.0,1,1,1,3
+P0594,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0628,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0593,4,Local ISIS Fighter,4.0,1,1,1,2
+P0591,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0627,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0626,1,Peshmerga,4.0,0,0,0,1
+P0625,4,Local ISIS Fighter,1.0,1,1,1,3
+P0590,5,Foreign ISIS Fighter,1.0,1,0,1,4
+P0589,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0588,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0587,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P0624,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0623,1,Peshmerga,4.0,0,0,0,3
+P0586,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0585,4,Local ISIS Fighter,1.0,1,1,1,3
+P0584,1,Peshmerga,4.0,0,0,0,1
+P0622,4,Local ISIS Fighter,3.0,1,1,1,3
+P0583,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0582,1,Peshmerga,4.0,0,0,0,3
+P0581,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0580,1,Peshmerga,4.0,0,0,0,2
+P0579,2,Displaced Sunni Arab,4.0,1,0,0,2
+P0578,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P0576,1,Peshmerga,4.0,0,0,0,1
+P0575,4,Local ISIS Fighter,1.0,1,1,1,3
+P0577,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0574,1,Peshmerga,4.0,0,0,0,5
+P0573,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0572,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0571,4,Local ISIS Fighter,1.0,1,1,1,3
+P0570,4,Local ISIS Fighter,4.0,1,1,1,1
+P0568,1,Peshmerga,4.0,0,0,0,5
+P0523,4,Local ISIS Fighter,4.0,1,1,1,3
+P0569,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0522,1,Peshmerga,4.0,0,0,0,5
+P0567,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P0566,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0565,4,Local ISIS Fighter,1.0,1,1,1,2
+P0521,4,Local ISIS Fighter,2.0,1,1,1,3
+P0564,1,Peshmerga,4.0,0,0,0,1
+P0520,4,Local ISIS Fighter,3.0,1,1,1,3
+P0563,1,Peshmerga,4.0,0,0,0,3
+P0519,3,Sunni Arab Collaborator,1.0,1,1,0,4
+P0561,4,Local ISIS Fighter,1.0,1,1,1,4
+P0518,4,Local ISIS Fighter,1.0,1,1,1,2
+P0562,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0515,3,Sunni Arab Collaborator,3.0,1,1,0,4
+P0514,1,Peshmerga,4.0,0,0,0,3
+P0517,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0516,2,Displaced Sunni Arab,2.0,1,0,0,5
+P0513,1,Peshmerga,4.0,0,0,0,5
+P0559,1,Peshmerga,4.0,0,0,0,2
+P0511,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P0558,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0512,1,Peshmerga,4.0,0,0,0,2
+P0560,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P0557,1,Peshmerga,4.0,0,0,0,3
+P0510,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0556,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P0509,1,Peshmerga,4.0,0,0,0,1
+P0555,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P0508,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0553,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P0507,4,Local ISIS Fighter,4.0,1,1,1,3
+P0554,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0552,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P0506,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P0551,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0549,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P0548,1,Peshmerga,4.0,0,0,0,5
+P0547,1,Peshmerga,4.0,0,0,0,5
+P0550,2,Displaced Sunni Arab,4.0,1,0,0,2
+P0505,4,Local ISIS Fighter,2.0,1,1,1,1
+P0504,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0546,1,Peshmerga,4.0,0,0,0,1
+P0544,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0545,1,Peshmerga,4.0,0,0,0,1
+P0543,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P0503,1,Peshmerga,4.0,0,0,0,4
+P0542,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P0502,1,Peshmerga,4.0,0,0,0,3
+P0541,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0500,1,Peshmerga,4.0,0,0,0,3
+P0501,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0499,4,Local ISIS Fighter,1.0,1,1,1,3
+P0540,1,Peshmerga,4.0,0,0,0,3
+P0498,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P0539,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0497,1,Peshmerga,4.0,0,0,0,3
+P0538,3,Sunni Arab Collaborator,1.0,1,1,0,4
+P0537,1,Peshmerga,4.0,0,0,0,2
+P0496,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0495,1,Peshmerga,4.0,0,0,0,3
+P0536,4,Local ISIS Fighter,4.0,1,1,1,3
+P0494,4,Local ISIS Fighter,4.0,1,1,1,4
+P0534,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0535,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0493,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0492,1,Peshmerga,4.0,0,0,0,2
+P0491,4,Local ISIS Fighter,1.0,1,1,1,1
+P0533,4,Local ISIS Fighter,4.0,1,1,1,3
+P0532,4,Local ISIS Fighter,4.0,1,1,1,2
+P0490,4,Local ISIS Fighter,2.0,1,1,1,3
+P0531,1,Peshmerga,4.0,0,0,0,5
+P0489,4,Local ISIS Fighter,4.0,1,1,1,3
+P0488,1,Peshmerga,4.0,0,0,0,5
+P0530,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0487,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P0529,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0528,1,Peshmerga,4.0,0,0,0,1
+P0527,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0525,1,Peshmerga,4.0,0,0,0,3
+P0526,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P0524,1,Peshmerga,4.0,0,0,0,3
+P0486,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P0485,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0484,4,Local ISIS Fighter,4.0,1,1,1,1
+P0483,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0482,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P0481,4,Local ISIS Fighter,4.0,1,1,1,2
+P0480,4,Local ISIS Fighter,4.0,1,1,1,3
+P0479,1,Peshmerga,4.0,0,0,0,1
+P0478,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0477,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0476,4,Local ISIS Fighter,4.0,1,1,1,3
+P0474,4,Local ISIS Fighter,4.0,1,1,1,1
+P0475,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0473,4,Local ISIS Fighter,4.0,1,1,1,1
+P0472,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0471,4,Local ISIS Fighter,1.0,1,1,1,4
+P0431,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P0470,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P0469,1,Peshmerga,4.0,0,0,0,5
+P0430,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0468,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0429,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P0467,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0428,4,Local ISIS Fighter,1.0,1,1,1,4
+P0466,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0465,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0464,4,Local ISIS Fighter,4.0,1,1,1,3
+P0463,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P0462,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P0461,1,Peshmerga,4.0,0,0,0,3
+P0427,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P0460,4,Local ISIS Fighter,2.0,1,1,1,2
+P0425,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0426,4,Local ISIS Fighter,4.0,1,1,1,3
+P0459,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P0424,4,Local ISIS Fighter,1.0,1,1,1,1
+P0456,1,Peshmerga,4.0,0,0,0,2
+P0455,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P0458,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0423,4,Local ISIS Fighter,4.0,1,1,1,2
+P0457,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0422,1,Peshmerga,4.0,0,0,0,3
+P0421,4,Local ISIS Fighter,1.0,1,1,1,3
+P0420,1,Peshmerga,4.0,0,0,0,3
+P0454,1,Peshmerga,4.0,0,0,0,1
+P0453,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0452,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0419,1,Peshmerga,4.0,0,0,0,2
+P0451,4,Local ISIS Fighter,1.0,1,1,1,5
+P0449,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P0450,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P0448,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0447,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P0418,4,Local ISIS Fighter,1.0,1,1,1,3
+P0417,1,Peshmerga,4.0,0,0,0,2
+P0445,1,Peshmerga,4.0,0,0,0,3
+P0444,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0443,1,Peshmerga,4.0,0,0,0,5
+P0442,5,Foreign ISIS Fighter,1.0,1,0,1,4
+P0416,4,Local ISIS Fighter,2.0,1,1,1,3
+P0415,4,Local ISIS Fighter,2.0,1,1,1,1
+P0441,1,Peshmerga,4.0,0,0,0,3
+P0440,1,Peshmerga,4.0,0,0,0,1
+P0439,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0438,1,Peshmerga,4.0,0,0,0,1
+P0414,1,Peshmerga,4.0,0,0,0,1
+P0437,2,Displaced Sunni Arab,4.0,1,0,0,2
+P0413,1,Peshmerga,4.0,0,0,0,2
+P0412,1,Peshmerga,4.0,0,0,0,3
+P0436,4,Local ISIS Fighter,4.0,1,1,1,1
+P0411,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0435,4,Local ISIS Fighter,1.0,1,1,1,3
+P0434,1,Peshmerga,4.0,0,0,0,2
+P0410,5,Foreign ISIS Fighter,2.0,1,0,1,2
+P0409,1,Peshmerga,4.0,0,0,0,3
+P0432,4,Local ISIS Fighter,4.0,1,1,1,2
+P0433,1,Peshmerga,4.0,0,0,0,3
+P0408,1,Peshmerga,4.0,0,0,0,1
+P0407,4,Local ISIS Fighter,1.0,1,1,1,1
+P0406,4,Local ISIS Fighter,4.0,1,1,1,2
+P0405,4,Local ISIS Fighter,4.0,1,1,1,2
+P0403,1,Peshmerga,4.0,0,0,0,1
+P0404,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P0402,1,Peshmerga,4.0,0,0,0,1
+P0401,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P0400,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P0399,1,Peshmerga,4.0,0,0,0,5
+P0398,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0397,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0396,2,Displaced Sunni Arab,4.0,1,0,0,2
+P0395,1,Peshmerga,4.0,0,0,0,2
+P0394,4,Local ISIS Fighter,1.0,1,1,1,3
+P0393,1,Peshmerga,4.0,0,0,0,3
+P0392,1,Peshmerga,4.0,0,0,0,1
+P0391,4,Local ISIS Fighter,4.0,1,1,1,1
+P0390,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0389,4,Local ISIS Fighter,4.0,1,1,1,3
+P0388,4,Local ISIS Fighter,1.0,1,1,1,3
+P0387,4,Local ISIS Fighter,4.0,1,1,1,2
+P0386,1,Peshmerga,4.0,0,0,0,3
+P0347,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0346,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0385,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0384,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0345,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0383,1,Peshmerga,4.0,0,0,0,5
+P0344,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P0343,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P0342,5,Foreign ISIS Fighter,3.0,1,0,1,4
+P0382,2,Displaced Sunni Arab,4.0,1,0,0,2
+P0341,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0340,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P0381,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0380,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0339,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0336,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0338,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0378,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0335,1,Peshmerga,4.0,0,0,0,5
+P0379,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P0337,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0334,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0332,1,Peshmerga,4.0,0,0,0,1
+P0333,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P0331,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0330,4,Local ISIS Fighter,1.0,1,1,1,1
+P0376,1,Peshmerga,4.0,0,0,0,3
+P0377,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0375,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P0374,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0329,1,Peshmerga,4.0,0,0,0,4
+P0328,4,Local ISIS Fighter,4.0,1,1,1,2
+P0327,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P0373,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0372,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0371,1,Peshmerga,4.0,0,0,0,2
+P0326,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P0370,1,Peshmerga,4.0,0,0,0,1
+P0325,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0324,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0323,1,Peshmerga,4.0,0,0,0,3
+P0369,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0368,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0367,2,Displaced Sunni Arab,4.0,1,0,0,2
+P0322,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P0321,5,Foreign ISIS Fighter,4.0,1,0,1,4
+P0320,3,Sunni Arab Collaborator,1.0,1,1,0,4
+P0319,1,Peshmerga,4.0,0,0,0,1
+P0318,4,Local ISIS Fighter,1.0,1,1,1,3
+P0317,1,Peshmerga,4.0,0,0,0,5
+P0366,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0365,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P0364,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0363,1,Peshmerga,4.0,0,0,0,2
+P0362,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P0360,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0361,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P0359,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P0316,4,Local ISIS Fighter,3.0,1,1,1,3
+P0315,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0314,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0358,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0313,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0357,4,Local ISIS Fighter,2.0,1,1,1,2
+P0311,4,Local ISIS Fighter,4.0,1,1,1,2
+P0312,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0356,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P0310,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P0355,1,Peshmerga,4.0,0,0,0,3
+P0309,1,Peshmerga,4.0,0,0,0,4
+P0354,1,Peshmerga,4.0,0,0,0,2
+P0308,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P0353,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P0352,2,Displaced Sunni Arab,4.0,1,0,0,2
+P0351,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0350,4,Local ISIS Fighter,1.0,1,1,1,3
+P0349,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P0348,4,Local ISIS Fighter,1.0,1,1,1,3
+P0307,4,Local ISIS Fighter,2.0,1,1,1,2
+P0306,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P0305,4,Local ISIS Fighter,2.0,1,1,1,5
+P0304,4,Local ISIS Fighter,1.0,1,1,1,1
+P0303,1,Peshmerga,4.0,0,0,0,1
+P0302,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P0301,4,Local ISIS Fighter,4.0,1,1,1,3
+P0300,4,Local ISIS Fighter,3.0,1,1,1,3
+P0298,4,Local ISIS Fighter,4.0,1,1,1,3
+P0299,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0297,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P0296,4,Local ISIS Fighter,4.0,1,1,1,3
+P0294,4,Local ISIS Fighter,4.0,1,1,1,2
+P0248,1,Peshmerga,4.0,0,0,0,5
+P0246,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0247,4,Local ISIS Fighter,2.0,1,1,1,1
+P0293,1,Peshmerga,4.0,0,0,0,3
+P0292,4,Local ISIS Fighter,1.0,1,1,1,5
+P0295,4,Local ISIS Fighter,1.0,1,1,1,5
+P0245,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0291,2,Displaced Sunni Arab,3.0,1,0,0,3
+P0244,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P0290,1,Peshmerga,4.0,0,0,0,2
+P0243,1,Peshmerga,4.0,0,0,0,3
+P0241,4,Local ISIS Fighter,3.0,1,1,1,3
+P0289,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0288,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0287,4,Local ISIS Fighter,2.0,1,1,1,3
+P0242,4,Local ISIS Fighter,4.0,1,1,1,2
+P0286,1,Peshmerga,4.0,0,0,0,1
+P0240,1,Peshmerga,4.0,0,0,0,1
+P0238,4,Local ISIS Fighter,4.0,1,1,1,1
+P0285,1,Peshmerga,4.0,0,0,0,1
+P0284,1,Peshmerga,4.0,0,0,0,2
+P0239,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0237,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0236,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0235,5,Foreign ISIS Fighter,1.0,1,0,1,5
+P0234,4,Local ISIS Fighter,4.0,1,1,1,4
+P0233,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0282,4,Local ISIS Fighter,1.0,1,1,1,3
+P0283,1,Peshmerga,4.0,0,0,0,5
+P0232,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P0231,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P0281,1,Peshmerga,4.0,0,0,0,1
+P0280,4,Local ISIS Fighter,3.0,1,1,1,4
+P0279,1,Peshmerga,4.0,0,0,0,5
+P0230,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P0229,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0277,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P0278,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P0276,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P0227,1,Peshmerga,4.0,0,0,0,4
+P0228,2,Displaced Sunni Arab,1.0,1,0,0,3
+P0275,1,Peshmerga,4.0,0,0,0,3
+P0274,1,Peshmerga,4.0,0,0,0,1
+P0272,1,Peshmerga,4.0,0,0,0,5
+P0271,1,Peshmerga,4.0,0,0,0,2
+P0226,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0273,1,Peshmerga,4.0,0,0,0,1
+P0270,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0225,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0269,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0224,2,Displaced Sunni Arab,3.0,1,0,0,3
+P0223,3,Sunni Arab Collaborator,1.0,1,1,0,3
+P0222,5,Foreign ISIS Fighter,3.0,1,0,1,4
+P0221,4,Local ISIS Fighter,2.0,1,1,1,3
+P0268,4,Local ISIS Fighter,4.0,1,1,1,2
+P0267,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0266,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0220,4,Local ISIS Fighter,1.0,1,1,1,3
+P0265,1,Peshmerga,4.0,0,0,0,1
+P0219,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P0218,4,Local ISIS Fighter,2.0,1,1,1,1
+P0264,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0217,1,Peshmerga,4.0,0,0,0,1
+P0216,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0263,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0262,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0215,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P0214,4,Local ISIS Fighter,4.0,1,1,1,2
+P0261,3,Sunni Arab Collaborator,2.0,1,1,0,4
+P0213,1,Peshmerga,4.0,0,0,0,1
+P0212,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0211,4,Local ISIS Fighter,1.0,1,1,1,1
+P0210,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P0209,1,Peshmerga,4.0,0,0,0,1
+P0260,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0208,4,Local ISIS Fighter,4.0,1,1,1,2
+P0207,1,Peshmerga,4.0,0,0,0,2
+P0206,1,Peshmerga,4.0,0,0,0,1
+P0259,1,Peshmerga,4.0,0,0,0,3
+P0258,1,Peshmerga,4.0,0,0,0,1
+P0257,1,Peshmerga,4.0,0,0,0,2
+P0205,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P0256,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0255,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P0253,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P0254,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0252,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P0204,4,Local ISIS Fighter,1.0,1,1,1,1
+P0251,3,Sunni Arab Collaborator,2.0,1,1,0,4
+P0203,1,Peshmerga,4.0,0,0,0,2
+P0202,1,Peshmerga,4.0,0,0,0,3
+P0250,4,Local ISIS Fighter,4.0,1,1,1,1
+P0249,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P0201,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0200,4,Local ISIS Fighter,1.0,1,1,1,1
+P0199,3,Sunni Arab Collaborator,4.0,1,1,0,5
+P0198,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0197,4,Local ISIS Fighter,1.0,1,1,1,1
+P0195,1,Peshmerga,4.0,0,0,0,1
+P0196,1,Peshmerga,4.0,0,0,0,3
+P0194,4,Local ISIS Fighter,4.0,1,1,1,2
+P0193,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P0158,1,Peshmerga,4.0,0,0,0,2
+P0159,1,Peshmerga,4.0,0,0,0,1
+P0157,4,Local ISIS Fighter,4.0,1,1,1,2
+P0155,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0154,1,Peshmerga,4.0,0,0,0,1
+P0192,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P0156,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0153,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0150,4,Local ISIS Fighter,1.0,1,1,1,4
+P0152,1,Peshmerga,4.0,0,0,0,1
+P0151,1,Peshmerga,4.0,0,0,0,2
+P0148,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P0149,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0191,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0190,5,Foreign ISIS Fighter,2.0,1,0,1,1
+P0189,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0147,4,Local ISIS Fighter,3.0,1,1,1,1
+P0187,1,Peshmerga,4.0,0,0,0,4
+P0188,4,Local ISIS Fighter,4.0,1,1,1,2
+P0146,4,Local ISIS Fighter,1.0,1,1,1,4
+P0186,1,Peshmerga,4.0,0,0,0,3
+P0145,1,Peshmerga,4.0,0,0,0,1
+P0185,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0144,1,Peshmerga,4.0,0,0,0,3
+P0143,1,Peshmerga,4.0,0,0,0,1
+P0184,4,Local ISIS Fighter,1.0,1,1,1,1
+P0142,1,Peshmerga,4.0,0,0,0,1
+P0183,1,Peshmerga,3.0,0,0,0,3
+P0182,3,Sunni Arab Collaborator,2.0,1,1,0,5
+P0181,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P0180,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0141,1,Peshmerga,4.0,0,0,0,3
+P0140,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0179,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0178,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0139,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0138,4,Local ISIS Fighter,1.0,1,1,1,1
+P0177,4,Local ISIS Fighter,1.0,1,1,1,1
+P0176,4,Local ISIS Fighter,1.0,1,1,1,3
+P0175,1,Peshmerga,4.0,0,0,0,2
+P0174,4,Local ISIS Fighter,2.0,1,1,1,2
+P0137,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0173,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P0136,1,Peshmerga,4.0,0,0,0,3
+P0172,4,Local ISIS Fighter,1.0,1,1,1,3
+P0135,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0134,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P0133,3,Sunni Arab Collaborator,2.0,1,1,0,3
+P0171,3,Sunni Arab Collaborator,1.0,1,1,0,4
+P0170,4,Local ISIS Fighter,1.0,1,1,1,2
+P0131,4,Local ISIS Fighter,3.0,1,1,1,1
+P0130,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0132,4,Local ISIS Fighter,3.0,1,1,1,5
+P0129,3,Sunni Arab Collaborator,3.0,1,1,0,5
+P0169,5,Foreign ISIS Fighter,2.0,1,0,1,5
+P0128,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P0168,1,Peshmerga,4.0,0,0,0,3
+P0166,4,Local ISIS Fighter,3.0,1,1,1,3
+P0127,1,Peshmerga,4.0,0,0,0,2
+P0126,3,Sunni Arab Collaborator,3.0,1,1,0,3
+P0167,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0125,1,Peshmerga,4.0,0,0,0,4
+P0165,5,Foreign ISIS Fighter,3.0,1,0,1,3
+P0124,4,Local ISIS Fighter,4.0,1,1,1,1
+P0164,4,Local ISIS Fighter,3.0,1,1,1,5
+P0122,1,Peshmerga,4.0,0,0,0,2
+P0163,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0123,3,Sunni Arab Collaborator,2.0,1,1,0,2
+P0162,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0161,4,Local ISIS Fighter,4.0,1,1,1,5
+P0160,1,Peshmerga,4.0,0,0,0,2
+P0121,4,Local ISIS Fighter,4.0,1,1,1,2
+P0120,1,Peshmerga,4.0,0,0,0,2
+P0118,5,Foreign ISIS Fighter,2.0,1,0,1,2
+P0119,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0117,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0116,1,Peshmerga,4.0,0,0,0,3
+P0115,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P0114,1,Peshmerga,4.0,0,0,0,3
+P0113,4,Local ISIS Fighter,3.0,1,1,1,1
+P0112,4,Local ISIS Fighter,2.0,1,1,1,3
+P0111,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0110,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0109,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P0108,4,Local ISIS Fighter,4.0,1,1,1,1
+P0107,4,Local ISIS Fighter,2.0,1,1,1,3
+P0106,4,Local ISIS Fighter,3.0,1,1,1,3
+P0105,5,Foreign ISIS Fighter,2.0,1,0,1,3
+P0104,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0103,1,Peshmerga,4.0,0,0,0,1
+P0101,3,Sunni Arab Collaborator,3.0,1,1,0,2
+P0100,2,Displaced Sunni Arab,4.0,1,0,0,1
+P0102,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0099,2,Displaced Sunni Arab,1.0,1,0,0,5
+P0057,4,Local ISIS Fighter,4.0,1,1,1,1
+P0056,5,Foreign ISIS Fighter,1.0,1,0,1,4
+P0098,1,Peshmerga,4.0,0,0,0,5
+P0097,1,Peshmerga,4.0,0,0,0,3
+P0055,4,Local ISIS Fighter,3.0,1,1,1,3
+P0096,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P0054,2,Displaced Sunni Arab,3.0,1,0,0,1
+P0095,4,Local ISIS Fighter,4.0,1,1,1,5
+P0052,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0053,1,Peshmerga,4.0,0,0,0,1
+P0094,1,Peshmerga,4.0,0,0,0,5
+P0051,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P0050,1,Peshmerga,3.0,0,0,0,4
+P0093,1,Peshmerga,4.0,0,0,0,1
+P0049,4,Local ISIS Fighter,4.0,1,1,1,3
+P0092,5,Foreign ISIS Fighter,3.0,1,0,1,2
+P0048,3,Sunni Arab Collaborator,4.0,1,1,0,1
+P0091,4,Local ISIS Fighter,3.0,1,1,1,5
+P0090,2,Displaced Sunni Arab,4.0,1,0,0,2
+P0047,3,Sunni Arab Collaborator,1.0,1,1,0,2
+P0089,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0088,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0046,4,Local ISIS Fighter,1.0,1,1,1,3
+P0087,1,Peshmerga,4.0,0,0,0,3
+P0086,1,Peshmerga,4.0,0,0,0,2
+P0085,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0084,4,Local ISIS Fighter,2.0,1,1,1,3
+P0045,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0044,2,Displaced Sunni Arab,3.0,1,0,0,5
+P0043,1,Peshmerga,4.0,0,0,0,5
+P0083,4,Local ISIS Fighter,3.0,1,1,1,3
+P0042,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P0041,1,Peshmerga,4.0,0,0,0,3
+P0082,5,Foreign ISIS Fighter,1.0,1,0,1,2
+P0040,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0081,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0080,1,Peshmerga,4.0,0,0,0,2
+P0039,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0079,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0078,5,Foreign ISIS Fighter,4.0,1,0,1,5
+P0038,3,Sunni Arab Collaborator,2.0,1,1,0,1
+P0037,5,Foreign ISIS Fighter,1.0,1,0,1,4
+P0076,1,Peshmerga,4.0,0,0,0,1
+P0077,4,Local ISIS Fighter,3.0,1,1,1,5
+P0036,1,Peshmerga,4.0,0,0,0,1
+P0035,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0075,5,Foreign ISIS Fighter,1.0,1,0,1,1
+P0034,5,Foreign ISIS Fighter,3.0,1,0,1,5
+P0073,1,Peshmerga,4.0,0,0,0,3
+P0074,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0033,4,Local ISIS Fighter,4.0,1,1,1,2
+P0032,5,Foreign ISIS Fighter,4.0,1,0,1,3
+P0072,4,Local ISIS Fighter,4.0,1,1,1,1
+P0031,3,Sunni Arab Collaborator,3.0,1,1,0,1
+P0030,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0071,1,Peshmerga,4.0,0,0,0,1
+P0070,1,Peshmerga,4.0,0,0,0,3
+P0069,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0068,4,Local ISIS Fighter,1.0,1,1,1,5
+P0067,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0066,4,Local ISIS Fighter,3.0,1,1,1,2
+P0028,4,Local ISIS Fighter,4.0,1,1,1,2
+P0027,3,Sunni Arab Collaborator,1.0,1,1,0,5
+P0026,1,Peshmerga,3.0,0,0,0,5
+P0029,2,Displaced Sunni Arab,4.0,1,0,0,5
+P0065,1,Peshmerga,4.0,0,0,0,3
+P0063,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0025,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0064,1,Peshmerga,4.0,0,0,0,2
+P0062,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0024,4,Local ISIS Fighter,4.0,1,1,1,2
+P0023,1,Peshmerga,4.0,0,0,0,2
+P0061,3,Sunni Arab Collaborator,1.0,1,1,0,1
+P0022,5,Foreign ISIS Fighter,4.0,1,0,1,2
+P0060,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0058,4,Local ISIS Fighter,1.0,1,1,1,4
+P0021,3,Sunni Arab Collaborator,3.0,1,1,0,4
+P0020,1,Peshmerga,4.0,0,0,0,4
+P0059,5,Foreign ISIS Fighter,4.0,1,0,1,1
+P0019,1,Peshmerga,4.0,0,0,0,1
+P0018,3,Sunni Arab Collaborator,4.0,1,1,0,3
+P0017,1,Peshmerga,4.0,0,0,0,1
+P0016,4,Local ISIS Fighter,1.0,1,1,1,1
+P0015,1,Peshmerga,4.0,0,0,0,2
+P0014,3,Sunni Arab Collaborator,4.0,1,1,0,2
+P0013,4,Local ISIS Fighter,4.0,1,1,1,3
+P0011,4,Local ISIS Fighter,1.0,1,1,1,2
+P0012,5,Foreign ISIS Fighter,3.0,1,0,1,1
+P0010,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0009,4,Local ISIS Fighter,2.0,1,1,1,3
+P0008,4,Local ISIS Fighter,1.0,1,1,1,3
+P0007,2,Displaced Sunni Arab,4.0,1,0,0,3
+P0006,5,Foreign ISIS Fighter,1.0,1,0,1,3
+P0004,1,Peshmerga,4.0,0,0,0,3
+P0003,4,Local ISIS Fighter,3.0,1,1,1,3
+P0005,4,Local ISIS Fighter,4.0,1,1,1,2
+P0002,4,Local ISIS Fighter,1.0,1,1,1,3
+P0001,2,Displaced Sunni Arab,4.0,1,0,0,3
